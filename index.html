@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="canvas"></canvas>
+
+  <!-- Start overlay (required for AudioContext) -->
+  <div class="overlay" id="overlay">
+    <div class="overlay-content">
+      <div class="logo">Aura</div>
+      <p class="tagline">Ambient sound &amp; visual experience</p>
+      <button id="start-btn">Begin</button>
+      <p class="hint">All audio synthesized in your browser — no downloads</p>
+    </div>
+  </div>
+
+  <!-- Controls -->
+  <div class="controls hidden" id="controls">
+    <div class="controls-inner">
+
+      <div class="controls-top">
+        <span class="app-label">AURA</span>
+        <div class="master-wrap">
+          <span class="master-label">Master</span>
+          <input type="range" id="master-vol" min="0" max="1" step="0.01" value="0.7">
+        </div>
+        <span class="timer" id="timer">0:00</span>
+        <span class="keys-hint">R · F · O · W</span>
+      </div>
+
+      <div class="sounds">
+
+        <div class="sound-card" data-sound="rain">
+          <div class="sound-row">
+            <span class="dot"></span>
+            <span class="sound-name">Rain</span>
+            <label class="toggle-switch">
+              <input type="checkbox" class="sound-toggle">
+              <span class="track"></span>
+            </label>
+          </div>
+          <input type="range" class="vol-slider" min="0" max="1" step="0.01" value="0.5">
+        </div>
+
+        <div class="sound-card" data-sound="fire">
+          <div class="sound-row">
+            <span class="dot"></span>
+            <span class="sound-name">Fire</span>
+            <label class="toggle-switch">
+              <input type="checkbox" class="sound-toggle">
+              <span class="track"></span>
+            </label>
+          </div>
+          <input type="range" class="vol-slider" min="0" max="1" step="0.01" value="0.5">
+        </div>
+
+        <div class="sound-card" data-sound="ocean">
+          <div class="sound-row">
+            <span class="dot"></span>
+            <span class="sound-name">Ocean</span>
+            <label class="toggle-switch">
+              <input type="checkbox" class="sound-toggle">
+              <span class="track"></span>
+            </label>
+          </div>
+          <input type="range" class="vol-slider" min="0" max="1" step="0.01" value="0.5">
+        </div>
+
+        <div class="sound-card" data-sound="wind">
+          <div class="sound-row">
+            <span class="dot"></span>
+            <span class="sound-name">Wind</span>
+            <label class="toggle-switch">
+              <input type="checkbox" class="sound-toggle">
+              <span class="track"></span>
+            </label>
+          </div>
+          <input type="range" class="vol-slider" min="0" max="1" step="0.01" value="0.5">
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
